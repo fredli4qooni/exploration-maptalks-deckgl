@@ -1,0 +1,8 @@
+{
+	"dependencies": {
+		"@deck.gl/core": "^9.2.2",
+		"@deck.gl/layers": "^9.2.2",
+		"deck.gl": "^9.2.2",
+		"maptalks": "^1.4.6"
+	}
+}
